@@ -16,7 +16,7 @@ const Skills = () => {
     },
     {
       title: "Tools & Technologies",
-      items: ["Microsoft Word", "Microsoft Excel", "Visual Studio Code", "Android Studio", "MySQL", "Google BigQuery", "Google Colab", "DBeaver", "Power BI", "Git/GitHub", "Figma", "Canva", "SmartPLS"]
+      items: ["Microsoft Word", "Microsoft Excel", "Visual Studio Code", "Android Studio", "MySQL", "Google BigQuery", "Google Colab", "DBeaver", "Metabase", "Power BI", "Git/GitHub", "Figma", "Canva", "SmartPLS"]
     },
     {
       title: "Soft Skills & Languages",
